@@ -21,18 +21,10 @@ I run [HexIT Labs](https://www.hexitlabs.com/) and work remotely from Thailand o
 
 Coding agents write most of the code. The pipeline around them decides what gets through.
 
-```mermaid
-flowchart LR
-    A[Goal] --> B[Task graph]
-    B --> C[Coding agents]
-    C --> D[AI review]
-    D --> E[Tiered CI]
-    D -- fix --> C
-    E -- fix --> C
-    E --> F[Staging]
-    F --> G{{Human decision}}
-    G --> H[Production]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img src="assets/pipeline-light.svg" alt="A goal becomes a graph of small tasks. Coding agents build them. AI review and CI must pass, or the change goes back. Then staging, my approval and production." width="100%">
+</picture>
 
 ## Open source
 
