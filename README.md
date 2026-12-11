@@ -19,12 +19,16 @@ I run [HexIT Labs](https://www.hexitlabs.com/) and work remotely from Thailand o
 
 ## How I ship
 
-Coding agents write most of the code. The pipeline around them decides what gets through.
+I set the goal and approve the release. In between, a coordinator agent runs a team of coding agents.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img src="assets/pipeline-light.svg" alt="A goal becomes a graph of small tasks. Coding agents build them. AI review and CI must pass, or the change goes back. Then staging, my approval and production." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orchestration-dark.svg">
+  <img src="assets/orchestration-light.svg" alt="I set the goal. A coordinator agent plans a task graph, hands out work to builder agents on their own branches, and merges what passes. An AI reviewer and CI must both pass, or the work goes back. Then staging, my approval and production." width="100%">
 </picture>
+
+- **Agents don't collide.** Each one gets a small task, a set of files and its own branch. Tasks that touch the same files run in order.
+- **Each job gets the right model.** A stronger model plans and coordinates, lighter ones build, and a separate reviewer scores the result. If the reviewer is down, a model from another vendor takes over.
+- **No agent can lower the bar.** Changes to the tests and rules behind the gate are never merged automatically.
 
 ## Open source
 
