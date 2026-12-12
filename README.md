@@ -1,25 +1,35 @@
 <a href="https://www.hexitlabs.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Robin Oppenstam. I turn manual work into systems that run." width="100%">
+    <img src="assets/banner-light.svg" alt="Robin Oppenstam. Independent Applied AI Engineer. AI agents for the work you repeat." width="100%">
   </picture>
 </a>
 
-### Applied AI engineer. I build agents and automated workflows, and I run them in production.
+## Independent Applied AI Engineer
 
-I sold building materials for four years before I wrote software for a living. I still start the same way: find out how the work gets done today, then build the system that takes it over.
+I’m Robin Oppenstam, founder of [HexIT Labs](https://www.hexitlabs.com/). I build AI agents, automate workflows and run the systems I ship. Four years in sales taught me how easily useful information gets lost between a call, a CRM and the next meeting.
 
-I run [HexIT Labs](https://www.hexitlabs.com/) and work remotely from Thailand on European hours. **I'm open to subcontracting for consultancies and product teams.** Message me on [LinkedIn](https://www.linkedin.com/in/robin-oppenstam-487466151/).
+I work directly with companies and as a subcontractor for consultancies and product teams. I’m based in Thailand (UTC+7) with European overlap. I work in English and Swedish.
 
-## Client work
+[Discuss a workflow](https://www.hexitlabs.com/#contact) · [Consultant profile (PDF)](https://www.hexitlabs.com/studio/robin-oppenstam.pdf) · [LinkedIn](https://www.linkedin.com/in/robin-oppenstam-487466151/)
 
-**CellFlow**, a sales CRM with built-in calling. I built it alone, from first commit to production, and about 30 people use it. It joins three telephony providers behind one interface, and an LLM transcribes and summarises the calls.
+## Selected work
 
-**An AI study coach** for university students, where I'm lead developer. It answers from each student's own material with citations, routes between Anthropic, OpenAI and Gemini, and keeps internal agents behind evaluation suites. It's in internal testing ahead of beta.
+**[CellFlow](https://www.hexitlabs.com/work/cellflow) · In production · Sole engineer**
+
+Around 30 people use this sales CRM. I integrated three telephony providers and built a workflow that turns calls into meeting briefs. If the summary arrives after a rep has written a note, the rep’s note wins.
+
+**[AI study coach](https://www.hexitlabs.com/work/study-coach) · Internal testing · Lead developer**
+
+I lead a five-person team building a study coach that cites each student’s own material. I built routing across Anthropic, OpenAI and Gemini with per-student cost controls. Eight evaluation suites cover the internal agents.
+
+**[Proposal pipeline](https://www.hexitlabs.com/work/proposal-pipeline) · Internal tool**
+
+One company website becomes three working proposals. Claims need supporting quotes. Checks send errors back for correction, and a person reviews the results before outreach.
 
 ## How I ship
 
-I set the goal and approve the release. In between, a coordinator agent runs a team of coding agents.
+I set the goal, check the integrated result on staging and approve the release. A coordinator agent handles the work between those steps.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/orchestration-dark.svg">
