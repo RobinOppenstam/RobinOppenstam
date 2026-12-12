@@ -1,7 +1,7 @@
 <a href="https://www.hexitlabs.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Robin Oppenstam. Independent Applied AI Engineer. AI agents for the work you repeat." width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hexit-static.png">
+    <img src="assets/hexit-labs.svg" alt="HexIT Labs · Robin Oppenstam, independent applied AI engineer. AI agents for the work you repeat." width="100%">
   </picture>
 </a>
 
@@ -17,7 +17,7 @@ I work directly with companies and as a subcontractor for consultancies and prod
 
 **[CellFlow](https://www.hexitlabs.com/work/cellflow) · In production · Sole engineer**
 
-Around 30 people use this sales CRM. I integrated three telephony providers and built a workflow that turns calls into meeting briefs. If the summary arrives after a rep has written a note, the rep’s note wins.
+Around 30 people use this sales CRM. I integrated three telephony providers and built a workflow that turns calls into meeting briefs. Advisers receive the context behind each booking in a portal that allocates meetings by area and quota.
 
 **[AI study coach](https://www.hexitlabs.com/work/study-coach) · Internal testing · Lead developer**
 
@@ -27,18 +27,18 @@ I lead a five-person team building a study coach that cites each student’s own
 
 One company website becomes three working proposals. Claims need supporting quotes. Checks send errors back for correction, and a person reviews the results before outreach.
 
-## How I ship
+## How I ship with coding agents
 
-I set the goal, check the integrated result on staging and approve the release. A coordinator agent handles the work between those steps.
+I define what the change needs to do and how we’ll test it. A coordinator agent maps dependencies so agents can work on separate branches in parallel. Changes that touch the same files run in sequence.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/orchestration-dark.svg">
-  <img src="assets/orchestration-light.svg" alt="I set the goal. A coordinator agent plans a task graph, hands out work to builder agents on their own branches, and merges what passes. An AI reviewer and CI must both pass, or the work goes back. Then staging, my approval and production." width="100%">
+  <img src="assets/orchestration-light.svg" alt="The coordinator assigns work to coding agents. Failed checks send changes back for revision. Once review and CI pass, I test the merged result on staging and approve the release." width="100%">
 </picture>
 
-- **Agents don't collide.** Each one gets a small task, a set of files and its own branch. Tasks that touch the same files run in order.
-- **Each job gets the right model.** A stronger model plans and coordinates, lighter ones build, and a separate reviewer scores the result. If the reviewer is down, a model from another vendor takes over.
-- **No agent can lower the bar.** Changes to the tests and rules behind the gate are never merged automatically.
+**Before merge** · Every change needs passing CI tests and a score of at least 4 out of 5 from a separate AI reviewer. If either check fails, the agent gets the feedback and revises the change. Changes to the tests or review rules always require human approval.
+
+**Before release** · I test the complete workflow on staging, including cases where the timing matters. In CellFlow, for example, I check that a late AI summary can fill an empty brief but can’t overwrite a sales rep’s notes. I make the final release decision.
 
 ## Open source
 
